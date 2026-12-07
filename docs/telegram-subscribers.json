@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-06T02:58:01.976Z",
+  "generatedAt": "2026-12-07T02:59:40.140Z",
   "channels": {
     "methodyzer": {
       "ok": true,
       "username": "methodyzer",
       "title": "Методайзер",
       "url": "https://t.me/methodyzer",
-      "count": 23455,
-      "formatted": "23 455 подписчиков",
-      "updatedAt": "2026-12-06T02:58:01.976Z",
+      "count": 23483,
+      "formatted": "23 483 подписчика",
+      "updatedAt": "2026-12-07T02:59:40.140Z",
       "source": "telegram",
       "stale": false
     },
@@ -18,9 +18,9 @@
       "username": "bogatyiillustartor",
       "title": "Богатый иллюстратор (ArtCosmos School)",
       "url": "https://t.me/bogatyiillustartor",
-      "count": 16031,
-      "formatted": "16 031 подписчик",
-      "updatedAt": "2026-12-06T02:58:01.976Z",
+      "count": 16029,
+      "formatted": "16 029 подписчиков",
+      "updatedAt": "2026-12-07T02:59:40.140Z",
       "source": "telegram",
       "stale": false
     }
