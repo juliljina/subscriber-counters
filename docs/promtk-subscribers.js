@@ -1,15 +1,15 @@
 window.TelegramSubscriberCounts = {
   "version": 1,
-  "generatedAt": "2026-12-20T00:29:22.708Z",
+  "generatedAt": "2026-12-21T00:54:48.320Z",
   "channels": {
     "promtk": {
       "ok": true,
       "username": "promtk",
       "title": "ПРО МТК",
       "url": "https://t.me/promtk",
-      "count": 1947,
-      "formatted": "1 947 подписчиков",
-      "updatedAt": "2026-12-20T00:29:22.708Z",
+      "count": 1950,
+      "formatted": "1 950 подписчиков",
+      "updatedAt": "2026-12-21T00:54:48.320Z",
       "source": "telegram",
       "stale": false
     }

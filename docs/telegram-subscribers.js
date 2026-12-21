@@ -1,15 +1,15 @@
 window.TelegramSubscriberCounts = {
   "version": 1,
-  "generatedAt": "2026-12-20T00:29:21.765Z",
+  "generatedAt": "2026-12-21T00:54:47.660Z",
   "channels": {
     "methodyzer": {
       "ok": true,
       "username": "methodyzer",
       "title": "Методайзер",
       "url": "https://t.me/methodyzer",
-      "count": 23724,
-      "formatted": "23 724 подписчика",
-      "updatedAt": "2026-12-20T00:29:21.765Z",
+      "count": 23799,
+      "formatted": "23 799 подписчиков",
+      "updatedAt": "2026-12-21T00:54:47.660Z",
       "source": "telegram",
       "stale": false
     },
@@ -18,9 +18,9 @@ window.TelegramSubscriberCounts = {
       "username": "bogatyiillustartor",
       "title": "Богатый иллюстратор (ArtCosmos School)",
       "url": "https://t.me/bogatyiillustartor",
-      "count": 15981,
-      "formatted": "15 981 подписчик",
-      "updatedAt": "2026-12-20T00:29:21.765Z",
+      "count": 15970,
+      "formatted": "15 970 подписчиков",
+      "updatedAt": "2026-12-21T00:54:47.660Z",
       "source": "telegram",
       "stale": false
     },
@@ -29,9 +29,9 @@ window.TelegramSubscriberCounts = {
       "username": "rustartupgrants",
       "title": "Гранты стартапам",
       "url": "https://t.me/rustartupgrants",
-      "count": 5674,
-      "formatted": "5 674 подписчика",
-      "updatedAt": "2026-12-20T00:29:21.765Z",
+      "count": 5681,
+      "formatted": "5 681 подписчик",
+      "updatedAt": "2026-12-21T00:54:47.660Z",
       "source": "telegram",
       "stale": false
     }
