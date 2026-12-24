@@ -1,15 +1,15 @@
 window.MaxSubscriberCounts = {
   "version": 1,
-  "generatedAt": "2026-12-23T01:57:20.130Z",
+  "generatedAt": "2026-12-24T02:15:17.591Z",
   "channels": {
     "id782615006635_biz": {
       "ok": true,
       "id": "id782615006635_biz",
       "title": "Гранты стартапам",
       "url": "https://max.ru/id782615006635_biz",
-      "count": 468,
-      "formatted": "468 подписчиков",
-      "updatedAt": "2026-12-23T01:57:20.130Z",
+      "count": 475,
+      "formatted": "475 подписчиков",
+      "updatedAt": "2026-12-24T02:15:17.591Z",
       "source": "max",
       "channelId": null,
       "stale": false
@@ -19,9 +19,9 @@ window.MaxSubscriberCounts = {
       "id": "methodyzer",
       "title": "Реальный Репетитор | Илья Методайзер",
       "url": "https://max.ru/methodyzer",
-      "count": 2806,
-      "formatted": "2 806 подписчиков",
-      "updatedAt": "2026-12-23T01:57:20.130Z",
+      "count": 2845,
+      "formatted": "2 845 подписчиков",
+      "updatedAt": "2026-12-24T02:15:17.591Z",
       "source": "max",
       "channelId": "70965304787146",
       "stale": false
