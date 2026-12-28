@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-27T01:11:13.800Z",
+  "generatedAt": "2026-12-28T01:56:43.775Z",
   "channels": {
     "promtk": {
       "ok": true,
       "username": "promtk",
       "title": "ПРО МТК",
       "url": "https://t.me/promtk",
-      "count": 1992,
-      "formatted": "1 992 подписчика",
-      "updatedAt": "2026-12-27T01:11:13.800Z",
+      "count": 1996,
+      "formatted": "1 996 подписчиков",
+      "updatedAt": "2026-12-28T01:56:43.775Z",
       "source": "telegram",
       "stale": false
     }

@@ -1,15 +1,15 @@
 window.TelegramSubscriberCounts = {
   "version": 1,
-  "generatedAt": "2026-12-27T01:11:12.847Z",
+  "generatedAt": "2026-12-28T01:56:43.231Z",
   "channels": {
     "methodyzer": {
       "ok": true,
       "username": "methodyzer",
       "title": "Методайзер",
       "url": "https://t.me/methodyzer",
-      "count": 24098,
-      "formatted": "24 098 подписчиков",
-      "updatedAt": "2026-12-27T01:11:12.847Z",
+      "count": 24143,
+      "formatted": "24 143 подписчика",
+      "updatedAt": "2026-12-28T01:56:43.231Z",
       "source": "telegram",
       "stale": false
     },
@@ -20,7 +20,7 @@ window.TelegramSubscriberCounts = {
       "url": "https://t.me/bogatyiillustartor",
       "count": 15957,
       "formatted": "15 957 подписчиков",
-      "updatedAt": "2026-12-27T01:11:12.847Z",
+      "updatedAt": "2026-12-28T01:56:43.231Z",
       "source": "telegram",
       "stale": false
     },
@@ -29,9 +29,9 @@ window.TelegramSubscriberCounts = {
       "username": "rustartupgrants",
       "title": "Гранты стартапам",
       "url": "https://t.me/rustartupgrants",
-      "count": 5715,
-      "formatted": "5 715 подписчиков",
-      "updatedAt": "2026-12-27T01:11:12.847Z",
+      "count": 5726,
+      "formatted": "5 726 подписчиков",
+      "updatedAt": "2026-12-28T01:56:43.231Z",
       "source": "telegram",
       "stale": false
     }
